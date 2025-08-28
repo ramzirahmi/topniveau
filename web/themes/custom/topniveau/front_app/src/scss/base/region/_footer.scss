@@ -1,0 +1,240 @@
+.footer-first {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    @include media-breakpoint-up(md) {
+    align-items: flex-start ;
+    justify-content: space-between;
+    @include media-breakpoint-up(lg) {
+    flex-wrap: nowrap;}
+   
+    }
+#block-logofooter {
+    width: 100%;
+    margin-bottom: 109px;
+      @include media-breakpoint-up(md) {
+        width: 45%;
+        margin-bottom: 0;
+      }
+    .field--name-field-image {
+        margin-bottom: 48px;
+        img {
+          max-width: 100%;
+          height: auto;
+        }
+    }
+    .field--name-body {
+        margin-bottom: 48px;
+        @include media-breakpoint-up(md) {max-width: 95%;}
+        p{
+            color: $grey;
+            font-family: 'Raleway', sans-serif;
+            font-size: 16px;
+            font-style: normal;
+            font-weight: 500;
+            line-height: 24px; /* 150% */
+        }
+    }
+    .field--name-field-reseau-sociaux {
+        display: flex;
+        flex-direction: row;
+        >.field__item {
+            .paragraph--type--reseau-sociaux {
+                margin-right: 40px;
+                .field--name-field-lien {
+                    position: relative;
+                    margin-right: 40px;
+                    a{
+                        content: '';
+                        background-repeat: no-repeat;
+                        position: absolute;
+                        width: 40px;
+                        height: 40px;
+                        font-size: 0;
+                    }
+                }
+            }
+             &:nth-child(1){
+                .paragraph--type--reseau-sociaux {
+                 .field--name-field-lien {
+                    a {
+                        background-image: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Crect width='40' height='40' rx='8' fill='url(%23paint0_linear_378_2965)'/%3E%3Cpath d='M11.4662 13.4999C12.8066 13.4999 13.8932 12.4446 13.8932 11.1428C13.8932 9.84097 12.8066 8.78564 11.4662 8.78564C10.1258 8.78564 9.03915 9.84097 9.03915 11.1428C9.03915 12.4446 10.1258 13.4999 11.4662 13.4999Z' fill='white'/%3E%3Cpath d='M13.7367 31.2143H9.03915V15.5H13.7367V31.2143ZM30.9609 31.2143H26.2634V22.8197C26.2634 20.6323 25.4867 19.5433 23.9475 19.5433C22.7277 19.5433 21.9542 20.153 21.5658 21.374C21.5658 23.3571 21.5658 31.2143 21.5658 31.2143H16.8683C16.8683 31.2143 16.931 17.0714 16.8683 15.5H20.5762L20.8628 18.6429H20.9599C21.9229 17.0714 23.4621 16.006 25.5728 16.006C27.1778 16.006 28.4759 16.4539 29.4671 17.579C30.4645 18.7057 30.9609 20.2174 30.9609 22.3404V31.2143Z' fill='white'/%3E%3Cdefs%3E%3ClinearGradient id='paint0_linear_378_2965' x1='6.11699e-10' y1='20' x2='40' y2='20.2847' gradientUnits='userSpaceOnUse'%3E%3Cstop stop-color='%234A4244'/%3E%3Cstop offset='0.941' stop-color='%23403A3C'/%3E%3C/linearGradient%3E%3C/defs%3E%3C/svg%3E%0A");
+                    }
+                 }
+                }
+            }
+            &:nth-child(2){
+                .paragraph--type--reseau-sociaux {
+                 .field--name-field-lien {
+                    a {
+                     background-image: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Crect width='40' height='40' rx='8' fill='url(%23paint0_linear_378_2971)'/%3E%3Cpath d='M25.5 9H14.5C11.4624 9 9 11.4624 9 14.5V25.5C9 28.5376 11.4624 31 14.5 31H25.5C28.5376 31 31 28.5376 31 25.5V14.5C31 11.4624 28.5376 9 25.5 9Z' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M24.4 19.3071C24.5357 20.2226 24.3794 21.1575 23.9531 21.979C23.5269 22.8005 22.8525 23.4666 22.0258 23.8827C21.1991 24.2988 20.2623 24.4436 19.3486 24.2966C18.4348 24.1496 17.5907 23.7182 16.9363 23.0638C16.2819 22.4094 15.8505 21.5652 15.7035 20.6515C15.5564 19.7378 15.7013 18.801 16.1174 17.9743C16.5334 17.1476 17.1996 16.4732 18.0211 16.047C18.8426 15.6207 19.7775 15.4643 20.693 15.6001C21.6268 15.7386 22.4913 16.1737 23.1589 16.8412C23.8264 17.5088 24.2615 18.3733 24.4 19.3071Z' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M26.05 13.95H26.061' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cdefs%3E%3ClinearGradient id='paint0_linear_378_2971' x1='6.11699e-10' y1='20' x2='40' y2='20.2847' gradientUnits='userSpaceOnUse'%3E%3Cstop stop-color='%234A4244'/%3E%3Cstop offset='0.941' stop-color='%23403A3C'/%3E%3C/linearGradient%3E%3C/defs%3E%3C/svg%3E%0A");
+                    }
+                 }
+                }
+            }
+             &:nth-child(3){
+                .paragraph--type--reseau-sociaux {
+                 .field--name-field-lien {
+                    a {
+                        background-image: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Crect width='40' height='40' rx='8' fill='url(%23paint0_linear_378_2976)'/%3E%3Cpath d='M21.8333 16.3333V14.1505C21.8333 13.1651 22.051 12.6667 23.5807 12.6667H25.5V9H22.2974C18.3729 9 17.0781 10.799 17.0781 13.887V16.3333H14.5V20H17.0781V31H21.8333V20H25.0646L25.5 16.3333H21.8333Z' fill='white'/%3E%3Cdefs%3E%3ClinearGradient id='paint0_linear_378_2976' x1='6.11699e-10' y1='20' x2='40' y2='20.2847' gradientUnits='userSpaceOnUse'%3E%3Cstop stop-color='%234A4244'/%3E%3Cstop offset='0.941' stop-color='%23403A3C'/%3E%3C/linearGradient%3E%3C/defs%3E%3C/svg%3E%0A");
+                    }
+                 }
+                }
+            }
+             &:nth-child(4){
+                .paragraph--type--reseau-sociaux {
+                 .field--name-field-lien {
+                    a {
+                        background-image: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Crect width='40' height='40' rx='8' fill='url(%23paint0_linear_378_2978)'/%3E%3Cpath d='M22.0955 18.3165L30.2864 9H28.3456L21.2303 17.0877L15.5514 9H9L17.5895 21.2311L9 31H10.9407L18.4501 22.4571L24.4486 31H31L22.0955 18.3165ZM19.4365 21.3385L18.5649 20.1198L11.6406 10.4316H14.6219L20.2117 18.2532L21.0797 19.4719L28.3447 29.6381H25.3634L19.4365 21.3385Z' fill='white'/%3E%3Cdefs%3E%3ClinearGradient id='paint0_linear_378_2978' x1='6.11699e-10' y1='20' x2='40' y2='20.2847' gradientUnits='userSpaceOnUse'%3E%3Cstop stop-color='%234A4244'/%3E%3Cstop offset='0.941' stop-color='%23403A3C'/%3E%3C/linearGradient%3E%3C/defs%3E%3C/svg%3E%0A");
+                    }
+                 }
+                }
+            }
+        }
+    }
+}
+.menu--footer {
+    width: 50%;
+    @include media-breakpoint-up(md) {
+            width: 15%;
+            text-align: center;
+    }
+    ul {
+        list-style: none;
+        @include media-breakpoint-up(md) {
+        margin-top: -7px;}
+        li {
+            margin-bottom: 41px;
+            padding-top: 0;
+            a {
+            text-transform: capitalize;
+            color: $black-1;
+            font-family: 'Raleway', sans-serif;
+            font-size: 14px;
+            font-style: normal;
+            font-weight: 500;
+            line-height: normal;
+            padding: 0;
+            text-decoration: none;
+            }
+        }
+    }
+}
+
+#block-servicesfooter {
+    width: 50%;
+    @include media-breakpoint-up(md) {    width: 20%;}
+    .field--name-body {
+        p {
+            color: $black-1;
+            font-family: 'Raleway', sans-serif;
+            font-size: 14px;
+            font-style: normal;
+            font-weight: 500;
+            line-height: normal;
+             margin-bottom: 48px;
+        }
+        // p+p {
+        //     margin-bottom: 48px;
+        // }
+    }
+}
+
+#block-infofooter {  
+    width: 100%;
+ @include media-breakpoint-up(md) {    width: 40%;}
+ .field--name-body {
+            p {
+            color: $black-1;
+            font-family: 'Raleway', sans-serif;
+            font-size: 14px;
+            font-style: normal;
+            font-weight: 500;
+            line-height: normal;
+             margin-bottom: 48px;
+             a {
+            color: $black-1;
+            font-family: 'Raleway', sans-serif;
+            font-size: 14px;
+            font-style: normal;
+            font-weight: 500;
+            line-height: normal;
+            text-decoration: none;
+             }
+            }
+ }
+}
+
+
+}
+
+
+#block-copyright {
+    margin-top:48px;
+    margin-bottom: 32px;
+    .field--name-body {
+        text-align: center;
+        p {
+            color: $grey;
+            font-family: 'Raleway', sans-serif;
+            font-size: 16px;
+            font-style: normal;
+            font-weight: 500;
+            line-height: 24px; /* 150% */
+        }
+    }
+}
+
+
+body.dark-mode{
+.footer-first {
+    #block-logofooter {
+    .field--name-body {
+    
+        p{
+            color: #fff !important;
+   
+        }
+      }
+    }
+.menu--footer {
+   
+    ul {
+       
+        li {
+          
+            a {
+           
+            color: #fff !important;
+           
+            }
+        }
+    }
+}
+
+#block-servicesfooter {
+   
+    .field--name-body {
+        p {
+            color: #fff !important;
+        }
+    }
+}
+
+#block-infofooter {  
+  
+ .field--name-body {
+            p {
+            color: #fff;
+           
+             a {
+            color: #fff;
+             }
+            }
+ }
+}
+
+
+}
+
+}

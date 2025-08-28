@@ -1,0 +1,35 @@
+{#
+/**
+ * @file
+ * Default theme implementation for the dark mode toggle.
+ *
+ * Available variables:
+ * - selector: The CSS selector to target the dark mode toggle.
+ * - class: The CSS class to apply to the dark mode toggle.
+ * - attributes: HTML attributes for the container element.
+ *
+ * @see template_preprocess_dark_mode_toggle()
+ *
+ * @ingroup themeable
+ */
+#}
+{{ attach_library('dark_mode_toggle/dark-mode-toggle') }}
+<div{{ attributes }}>
+  <ul>
+    <li>
+      <button class="dark-mode-toggle__button__light">
+        {% trans %}Light{% endtrans %}
+      </button>
+    </li>
+    <li>
+      <button class="dark-mode-toggle__button__dark">
+        {% trans %}Dark{% endtrans %}
+      </button>
+    </li>
+    <li>
+      <button class="dark-mode-toggle__button__system">
+        {% trans %}System{% endtrans %}
+      </button>
+    </li>
+  </ul>
+</div>

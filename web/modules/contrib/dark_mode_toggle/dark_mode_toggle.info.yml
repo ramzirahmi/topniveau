@@ -1,0 +1,11 @@
+name: 'Dark Mode Toggle'
+description: 'Provides functionality to toggle the dark mode of a theme.'
+package: Other
+
+type: module
+core_version_requirement: ^10 || ^11
+
+# Information added by Drupal.org packaging script on 2025-02-03
+version: '1.0.0'
+project: 'dark_mode_toggle'
+datestamp: 1738594631

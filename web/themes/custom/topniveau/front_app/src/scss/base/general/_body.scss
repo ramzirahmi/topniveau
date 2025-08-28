@@ -1,0 +1,86 @@
+* {
+    margin:0;
+    padding: 0;
+}
+html {
+  scroll-behavior: smooth;
+//   overflow-x: auto !important;
+
+}
+html, body {
+    overflow-x: auto !important;
+}
+p ,ul li {
+    margin:0;
+    padding: 0;
+}
+
+#block-topniveau-page-title {
+    text-align: center;
+    h1 {
+        margin-top:100px;
+        font-family: 'Schibsted Grotesk', sans-serif;
+        color:$black-1;
+        font-size: 40px;
+        font-style: normal;
+        font-weight: 600;
+        line-height: normal;
+        margin-bottom: 48px;
+    }
+}
+
+#scrollTopButton-image{
+    background-image: url("data:image/svg+xml,%3Csvg width='32' height='32' viewBox='0 0 32 32' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Crect width='32' height='32' rx='16' fill='%23FCC11B'/%3E%3Cpath d='M8.30805 13.6949C8.30747 13.5937 8.32686 13.4933 8.36514 13.3996C8.40341 13.3059 8.4598 13.2207 8.53108 13.1489L15.4526 6.22748C15.5241 6.1554 15.6092 6.09819 15.7029 6.05914C15.7966 6.0201 15.8971 6 15.9986 6C16.1002 6 16.2007 6.0201 16.2944 6.05914C16.3881 6.09819 16.4732 6.1554 16.5447 6.22748L23.4662 13.1489C23.5379 13.2206 23.5948 13.3057 23.6336 13.3994C23.6724 13.4931 23.6924 13.5935 23.6924 13.6949C23.6924 13.7963 23.6724 13.8967 23.6336 13.9904C23.5948 14.0841 23.5379 14.1692 23.4662 14.2409C23.3945 14.3126 23.3094 14.3695 23.2157 14.4083C23.122 14.4471 23.0216 14.4671 22.9202 14.4671C22.8188 14.4671 22.7184 14.4471 22.6247 14.4083C22.531 14.3695 22.4459 14.3126 22.3741 14.2409L15.9986 7.85785L9.62314 14.2409C9.55165 14.313 9.46659 14.3702 9.37287 14.4092C9.27915 14.4483 9.17863 14.4684 9.07711 14.4684C8.97558 14.4684 8.87506 14.4483 8.78135 14.4092C8.68763 14.3702 8.60257 14.313 8.53108 14.2409C8.4598 14.169 8.40341 14.0838 8.36514 13.9901C8.32686 13.8964 8.30747 13.7961 8.30805 13.6949Z' fill='white'/%3E%3Cpath d='M15.2285 25.231L15.2285 6.77393C15.2285 6.56996 15.3095 6.37435 15.4537 6.23013C15.598 6.08591 15.7936 6.00488 15.9975 6.00488C16.2015 6.00488 16.3971 6.08591 16.5413 6.23013C16.6856 6.37435 16.7666 6.56996 16.7666 6.77393V25.231C16.7666 25.4349 16.6856 25.6305 16.5413 25.7748C16.3971 25.919 16.2015 26 15.9975 26C15.7936 26 15.598 25.919 15.4537 25.7748C15.3095 25.6305 15.2285 25.4349 15.2285 25.231Z' fill='white'/%3E%3C/svg%3E%0A");
+    background-repeat: no-repeat;
+} 
+
+.scroll-top-button {display: block;}
+
+.path-frontpage {
+    .view-display-id-page_1  {
+        display: none;
+    }
+}
+
+
+.page-node-type-page  {
+    .node--type-page {
+        .node__content {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding-bottom: 100px;
+            .field--name-field-image {
+                margin-bottom: 50px;
+                img {
+                    width: 100%;
+                    height: auto;
+                }
+            }
+        }
+    }
+    
+}
+
+body.dark-mode{
+    background-color: #262223 !important;
+
+    #block-topniveau-page-title {
+    h1 {
+        color:#fff !important
+    }
+   }
+}
+
+#block-darkmodeswitcher {
+    margin-top: -40px;
+    margin-left: 16px;
+ .darkmode-switcher {
+    .slider.round {
+        &::before{
+            background-image: url("data:image/svg+xml,%3Csvg width='32' height='32' viewBox='0 0 32 32' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Crect x='0.5' y='0.5' width='31' height='31' rx='15.5' fill='white'/%3E%3Crect x='0.5' y='0.5' width='31' height='31' rx='15.5' stroke='%23FCC11B'/%3E%3Cpath d='M16 19.75C18.0711 19.75 19.75 18.0711 19.75 16C19.75 13.9289 18.0711 12.25 16 12.25C13.9289 12.25 12.25 13.9289 12.25 16C12.25 18.0711 13.9289 19.75 16 19.75Z' stroke='%23FCC11B' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M16 10.25V9' stroke='%23FCC11B' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M11.9311 11.9313L11.0498 11.05' stroke='%23FCC11B' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M10.25 16H9' stroke='%23FCC11B' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M11.9311 20.0688L11.0498 20.95' stroke='%23FCC11B' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M16 21.75V23' stroke='%23FCC11B' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M20.0684 20.0688L20.9496 20.95' stroke='%23FCC11B' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M21.75 16H23' stroke='%23FCC11B' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M20.0684 11.9313L20.9496 11.05' stroke='%23FCC11B' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E%0A");
+        }
+    }
+ }
+}

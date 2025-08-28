@@ -1,0 +1,38 @@
+ .desktop-mobile {
+    display: block;
+    @include media-breakpoint-up(md) { display: none; }
+}
+.desktop-version {
+    display: none;
+    @include media-breakpoint-up(md) { display: block; }
+
+}
+   .swiper-wrapper {
+    margin-bottom: 25px !important;
+   }
+   .swiper-pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    .swiper-pagination-bullet {
+        background-color: #262223 !important;
+        opacity: 1 !important;
+        width: 50px !important;
+        border-radius: 5px !important;
+        margin: 0 -9px 0 0 !important;
+        &.swiper-pagination-bullet-active {
+            background-color: #FCC11B !important;
+        }
+    }
+   }
+
+body.dark-mode{
+    .swiper-pagination {
+         .swiper-pagination-bullet {
+            background-color: #fff !important;
+            &.swiper-pagination-bullet-active {
+            background-color: #FCC11B !important;
+            }
+         }
+    }
+}

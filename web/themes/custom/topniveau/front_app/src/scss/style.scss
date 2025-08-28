@@ -1,0 +1,27 @@
+@charset "UTF-8";
+// Import Bootstrap's SCSS
+@import "../../node_modules/bootstrap/scss/bootstrap";
+
+// Import Swiper styles
+@import "../../node_modules/swiper/swiper";
+
+// Optionally import modules (navigation, pagination, etc.)
+@import "../../node_modules/swiper/modules/navigation";
+@import "../../node_modules/swiper/modules/pagination";
+
+
+@import 'base/general/variables'  ;
+
+@import  'base/general/body'  ;
+@import  'base/general/swiper'  ;
+
+@import 'base/region/header' ;
+
+@import 'base/region/footer' ;
+
+@import 'base/bloc/intro' ;
+@import 'base/bloc/services' ;
+@import 'base/bloc/about' ;
+@import 'base/bloc/reviews' ;
+@import 'base/bloc/contact-us' ;
+@import 'base/views/page-projects' ;

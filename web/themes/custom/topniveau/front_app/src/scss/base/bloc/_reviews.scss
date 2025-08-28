@@ -1,0 +1,173 @@
+
+#block-reviews {
+   margin-top:32px;
+   margin-bottom: 32px;
+  @include media-breakpoint-up(md) {
+   margin-top:0;
+   margin-bottom: 100px;}
+h2 {
+       font-family: 'Schibsted Grotesk', sans-serif;
+        color:$black-1;
+        font-weight: 600;
+        font-size: 40px;
+        margin-bottom: 24px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        text-align: center;
+        @include media-breakpoint-up(md) {
+        margin-bottom: 48px;
+        }
+}
+.field--name-body {
+    margin-bottom: 24px;
+    @include media-breakpoint-up(md) {margin-bottom: 48px;}
+ p {
+    font-family: 'Raleway', sans-serif;
+    color: $grey !important;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 24px; /* 150% */
+ }
+}
+.reviews-body {
+      display: flex;
+    align-items: flex-end;
+    width: 67%;
+    text-align: left;
+    margin-left: auto;
+    margin-top: 16px;
+    .field--name-field-discription {
+      p {
+        color: #F3EEF9;
+        font-family: 'Schibsted Grotesk', sans-serif;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+      }
+    }
+}
+.info-note {
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+}
+.reviews-content {    padding: 6px 12px 32px 12px;}
+.field--name-field-image {
+  margin-right: 18px;
+}
+.info-dev {
+  margin-right: 12px;
+  .field--name-field-nom-prenom{
+   color: #F3EEF9;
+text-align: center;
+font-family: 'Schibsted Grotesk', sans-serif;
+font-size: 20px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+  }
+  .field--name-field-poste {
+    color: #F3EEF9;
+font-family: 'Schibsted Grotesk', sans-serif;
+font-size: 14px;
+font-style: italic;
+font-weight: 400;
+line-height: normal;
+  }
+}
+.mySwiper-reviews{
+  .swiper-wrapper {
+    .swiper-slide  {
+      width: auto;
+      margin-right: 48px;
+      .paragraph--type--reviews {
+        background-image: url("data:image/svg+xml,%3Csvg width='377' height='170' viewBox='0 0 377 170' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M16 0C7.16344 0 0 7.16344 0 16V97.956C0 106.793 7.16344 113.956 16 113.956H97.1C105.937 113.956 113.1 121.119 113.1 129.956V154C113.1 162.837 120.263 170 129.1 170H361C369.837 170 377 162.837 377 154V16C377 7.16344 369.837 0 361 0H16Z' fill='url(%23paint0_linear_597_671)'/%3E%3Cdefs%3E%3ClinearGradient id='paint0_linear_597_671' x1='10.0183' y1='-1.84376e-06' x2='94.6873' y2='259.011' gradientUnits='userSpaceOnUse'%3E%3Cstop stop-color='%23B18FCF'/%3E%3Cstop offset='1' stop-color='%235A4969'/%3E%3C/linearGradient%3E%3C/defs%3E%3C/svg%3E%0A");
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        display: flex;
+        width: 377px;
+        height: 170px;
+        flex-direction: column;
+        align-items: flex-start;
+        flex-shrink: 0;
+      }
+    }
+        
+  }
+}
+
+.field--name-field-note {
+  form.fivestar-form-1 {
+    .fivestar-outline {
+    div.fivestar-widget {
+      &.star.on {
+        a {
+          background-image: url("data:image/svg+xml,%3Csvg width='16' height='16' viewBox='0 0 16 16' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M3.61064 15.443C3.22464 15.641 2.78665 15.294 2.86465 14.851L3.69464 10.1212L0.171653 6.76529C-0.157346 6.4513 0.0136534 5.87732 0.454652 5.81532L5.35264 5.11935L7.53663 0.79249C7.73363 0.402503 8.26663 0.402503 8.46363 0.79249L10.6476 5.11935L15.5456 5.81532C15.9866 5.87732 16.1576 6.4513 15.8276 6.76529L12.3056 10.1212L13.1356 14.851C13.2136 15.294 12.7756 15.641 12.3896 15.443L7.99863 13.1871L3.61064 15.443Z' fill='%23FCC11B'/%3E%3C/svg%3E%0A") !important;
+        }
+      }
+      a {
+        
+      }
+    }
+   }
+  }
+}
+
+.fivestar-outline div.fivestar-widget .star {
+    width: 19px;
+    height: 16px;
+}
+
+.fivestar-outline div.fivestar-widget .star a {
+  pointer-events: none;
+  cursor: default;
+background-image: url("data:image/svg+xml,%3Csvg width='16' height='16' viewBox='0 0 16 16' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M3.61064 15.443C3.22464 15.641 2.78665 15.294 2.86465 14.851L3.69464 10.1212L0.171653 6.76529C-0.157346 6.4513 0.0136534 5.87732 0.454652 5.81532L5.35264 5.11935L7.53663 0.79249C7.73363 0.402503 8.26663 0.402503 8.46363 0.79249L10.6476 5.11935L15.5456 5.81532C15.9866 5.87732 16.1576 6.4513 15.8276 6.76529L12.3056 10.1212L13.1356 14.851C13.2136 15.294 12.7756 15.641 12.3896 15.443L7.99863 13.1871L3.61064 15.443Z' fill='%23Fff'/%3E%3C/svg%3E%0A");            background-position: 0;
+
+}
+
+.fivestar-outline div.fivestar-widget .star.on a {
+            background-image: url("data:image/svg+xml,%3Csvg width='16' height='16' viewBox='0 0 16 16' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M3.61064 15.443C3.22464 15.641 2.78665 15.294 2.86465 14.851L3.69464 10.1212L0.171653 6.76529C-0.157346 6.4513 0.0136534 5.87732 0.454652 5.81532L5.35264 5.11935L7.53663 0.79249C7.73363 0.402503 8.26663 0.402503 8.46363 0.79249L10.6476 5.11935L15.5456 5.81532C15.9866 5.87732 16.1576 6.4513 15.8276 6.76529L12.3056 10.1212L13.1356 14.851C13.2136 15.294 12.7756 15.641 12.3896 15.443L7.99863 13.1871L3.61064 15.443Z' fill='%23FCC11B'/%3E%3C/svg%3E%0A") !important;
+            background-position: 0;
+
+}
+}
+
+
+
+body.dark-mode{
+  #block-reviews {
+    h2 {
+      color: #fff !important;
+    }
+    .field--name-body {
+      p{
+        color: #6D7882 !important;
+      }
+    }
+    .reviews-body {
+        .field--name-field-discription {
+          p {
+            color: #262223 !important;
+          }
+        }
+      }
+      .info-dev {
+         .field--name-field-nom-prenom,.field--name-field-poste {
+          color: #262223!important;
+      }
+      }
+    .mySwiper-reviews{
+      .swiper-wrapper {
+        .swiper-slide  {
+          .paragraph--type--reviews {
+            background-image: url("data:image/svg+xml,%3Csvg width='377' height='170' viewBox='0 0 377 170' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M361 0C369.837 0 377 7.16344 377 16V154C377 162.837 369.837 170 361 170H129.1C120.263 170 113.1 162.837 113.1 154V129.956C113.1 121.119 105.936 113.956 97.0996 113.956H16C7.16345 113.956 0 106.793 0 97.9561V16C0 7.16344 7.16344 0 16 0H361Z' fill='%23B8CEDB'/%3E%3C/svg%3E%0A");
+          }
+        }
+      }
+    }
+
+  }
+}

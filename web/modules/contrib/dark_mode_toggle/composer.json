@@ -1,0 +1,18 @@
+{
+    "name": "drupal/dark_mode_toggle",
+    "description": "Provides functionality to toggle the dark mode of a theme.",
+    "type": "drupal-module",
+    "license": "GPL-2.0-or-later",
+    "authors": [
+        {
+            "name": "Niels Sluijs (watergate)",
+            "homepage": "https://www.drupal.org/u/watergate",
+            "role": "Maintainer"
+        }
+    ],
+    "homepage": "https://www.drupal.org/project/dark_mode_toggle",
+    "support": {
+        "issues": "https://www.drupal.org/project/issues/dark_mode_toggle",
+        "source": "http://cgit.drupalcode.org/dark_mode_toggle"
+    }
+}

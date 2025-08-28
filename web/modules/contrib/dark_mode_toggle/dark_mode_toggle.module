@@ -1,0 +1,21 @@
+<?php
+
+/**
+ * @file
+ * Primary module hooks for Dark Mode Toggle module.
+ */
+
+declare(strict_types=1);
+
+/**
+ * Implements hook_theme().
+ */
+function dark_mode_toggle_theme($existing, $type, $theme, $path) {
+  return [
+    'dark_mode_toggle' => [
+      'variables' => [
+        'attributes' => [],
+      ],
+    ],
+  ];
+}
